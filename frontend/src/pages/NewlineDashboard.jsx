@@ -21,13 +21,14 @@ const SITES_META = [
   { site_id: 'UMC',   site_name: 'BV ĐHYD TPHCM',      city: 'TP. HCM'   },
   { site_id: 'TDU',   site_name: 'BVĐK Thủ Đức',       city: 'TP. HCM'   },
   { site_id: 'KGI',   site_name: 'BVĐK Kiên Giang',    city: 'Kiên Giang'},
+  { site_id: 'DON',   site_name: 'BVĐK Đồng Nai',      city: 'Đồng Nai' },
 ];
 
 const SITE_COLOR = {
   ND115:'#1a73e8', TNH:'#0f9688', QY175:'#7b5ea7',
   DNA:'#e67e22',   VTI:'#e74c3c', YHN:'#2ecc71',
   QY103:'#3498db', CTH:'#9b59b6', UHU:'#f39c12', CDO:'#1abc9c',
-  UMC:'#c0392b',   TDU:'#8e44ad', KGI:'#16a085',
+  UMC:'#c0392b',   TDU:'#8e44ad', KGI:'#16a085', DON:'#d35400',
 };
 
 function StatCard({ label, value, sub, color }) {
